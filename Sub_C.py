@@ -22,7 +22,9 @@ def TDTR_Bidirectional_SUB_C(X, Ratio_data, tdelay, tau_rep, f,
         h[idx] = X[len(FITNLambda) + len(FITNC) + i]
 
     # Call model function (you must define this elsewhere)
-    Ts, _ = Integrator(N_layers,nnodes, layer_props, interface_props, pump_props, probe_props, f, tau_rep, tdelay)
+    Ts, _ = TDTR_Bidirectional_SUB_B(tdelay, tau_rep, f, Lambda, C, h, eta,
+                              r_pump, r_probe, P_pump, nnodes,
+                              X_heat, X_temp)
 
     # Absorption-weighted temperature response
     Tin_model = np.real(Ts) @ AbsProf / (np.ones(AbsProf.shape).T @ AbsProf)

@@ -3,7 +3,6 @@ from scipy.io import loadmat,savemat
 from Sub_A import TDTR_Bidirectional_SUB_A
 from lgwt_V4 import lgwt_V4
 
-'''
 def TDTR_Bidirectional_SUB_B(tdelay, tau_rep, f, Lambda, C, h, eta,
                               r_pump, r_probe, P_pump, nnodes,
                               X_heat, X_temp):
@@ -88,6 +87,7 @@ def TDTR_Bidirectional_SUB_B(tdelay, tau_rep, f, Lambda, C, h, eta,
     return T, Ratio
 
 
+'''
 import numpy as np
 from scipy.io import savemat
 
@@ -172,7 +172,9 @@ def TDTR_Bidirectional_SUB_B(tdelay, tau_rep, f, Lambda, C, h, eta,
 
     return T, Ratio
 '''
+
 '''
+
 import numpy as np
 from scipy.io import savemat
 
@@ -208,7 +210,7 @@ def TDTR_Bidirectional_SUB_B(tdelay, tau_rep, f, Lambda, C, h, G, eta,
     '''
 
 
-    '''
+'''
     for i, Xh in enumerate(X_heat):
         Ip = TDTR_Bidirectional_SUB_A(kvect, mvect / tau_rep + f,
                                       Lambda, C, h, eta,
@@ -259,10 +261,10 @@ def TDTR_Bidirectional_SUB_B(tdelay, tau_rep, f, Lambda, C, h, G, eta,
         Ratio[:, i] = -np.real(T[:, i]) / np.imag(T[:, i])
 
     return T, Ratio
-    '''
-
 
     '''
+
+'''
     freq_p = mvect/tau_rep + f
     freq_m = mvect/tau_rep - f
 
@@ -287,4 +289,5 @@ def TDTR_Bidirectional_SUB_B(tdelay, tau_rep, f, Lambda, C, h, G, eta,
         Ratio[:, i] = -np.real(T[:, i]) / np.imag(T[:, i])
 
     return T, Ratio
+
     '''
