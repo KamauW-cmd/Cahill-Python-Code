@@ -37,19 +37,6 @@ def TDTR_Bidirectional_SUB_C(X, Ratio_data, tdelay, tau_rep, f,
     print("X =", X)
 
     # Plotting
-    '''
-    plt.figure(10)
-    plt.clf()
-    plt.semilogx(tdelay, -np.real(Ts) / np.imag(Ts), 'g', label='Model - Re/Im')
-    plt.semilogx(tdelay, Ratio_data, 'ob', label='Experimental Ratio')
-    plt.semilogx(tdelay, Ratio_model, 'k', label='Modeled Ratio')
-    plt.xlabel('Time Delay (ps)')
-    plt.ylabel('Ratio')
-    plt.legend()
-    plt.pause(0.01)
-    '''
-
-    # Plotting
     plt.figure(10)
     plt.clf()
 
