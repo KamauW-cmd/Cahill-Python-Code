@@ -1,8 +1,5 @@
 import numpy as np
 import matplotlib.pyplot as plt
-from Integrand import conduction_ratio_uv
-from Integrator import Integrator
-
 from Sub_B import TDTR_Bidirectional_SUB_B
 
 def TDTR_Bidirectional_SUB_C(X, Ratio_data, tdelay, tau_rep, f,

@@ -17,7 +17,7 @@ from extract_interior_V4 import extract_interior_V4  # you must define this help
 
 # ---- USER INPUT ----
 SysParam = parameter_example()
-datafile = Data_Processor(r'C:\Users\kamau\OneDrive\Documents\Research 2025\Python Code\Data\TDTR20x7-23-2025-AuonSiSandia_2')
+datafile = Data_Processor(r'C:\Users\kamau\OneDrive\Documents\Research 2025\Cahill Python Code\Data\TDTR20x7-23-2025-AuonSiSandia_2')
 tnorm = 200  # (ps)
 auto_on = True
 save_results = False

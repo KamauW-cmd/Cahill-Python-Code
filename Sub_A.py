@@ -29,7 +29,6 @@
 import numpy as np
 from scipy.io import savemat
 
-'''
 def TDTR_Bidirectional_SUB_A(kvectin, freq, Lambda, C, h, eta,
                               r_pump, r_probe, P_pump, X_heat, X_temp):
     """
@@ -216,7 +215,6 @@ def TDTR_Bidirectional_SUB_A(kvectin, freq, Lambda, C, h, eta,
 
     return Integrand
 
-'''
 
 
 '''
